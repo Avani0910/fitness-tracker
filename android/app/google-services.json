@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413327806942",
+    "project_id": "fitness-tracker-app-6760c",
+    "storage_bucket": "fitness-tracker-app-6760c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413327806942:android:742b19cdeb1f63f3444d4f",
+        "android_client_info": {
+          "package_name": "com.fitnesstracker.fittracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrZxMpK2J9ytKRkSc7RHt4AFBxmniMpWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

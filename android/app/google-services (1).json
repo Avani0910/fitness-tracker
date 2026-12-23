@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "413327806942",
+    "project_id": "fitness-tracker-app-6760c",
+    "storage_bucket": "fitness-tracker-app-6760c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413327806942:android:742b19cdeb1f63f3444d4f",
+        "android_client_info": {
+          "package_name": "com.fitnesstracker.fittracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "413327806942-44i646leh11mq7af9vrh7toethguegu2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fitnesstracker.fittracker",
+            "certificate_hash": "be90ecb7a889a8b9983961851aebd53f13b3b899"
+          }
+        },
+        {
+          "client_id": "413327806942-hpar449rslu3c73a9r59v76ikbef44qb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrZxMpK2J9ytKRkSc7RHt4AFBxmniMpWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "413327806942-hpar449rslu3c73a9r59v76ikbef44qb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "413327806942-dlf6jgaciu999gmo8fu69dk2cjusah5d.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fitnessTracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
